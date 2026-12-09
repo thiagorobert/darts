@@ -1,0 +1,8 @@
+# Darts (static build)
+
+Darts practice tracker, served at https://blog.thiago.pub/darts/.
+
+This repository only holds the built app (local mode: all data stays in the
+browser). It is published automatically; do not edit it by hand.
+
+Built from source commit `5e16d9caf821f91d7822634a9f35423452165765`.
